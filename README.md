@@ -9,15 +9,15 @@ The solution uses a parameter-driven approach in which customer-specific details
 
 1. Technology Used
 
-- Python
+   - Python
 
-- JSON
+   - JSON
 
-- Git
+   - Git
 
-- GitHub
+   - GitHub
 
-- Visual Studio Code
+   - Visual Studio Code
 
 2. Project Directory Structure
 
