@@ -18,7 +18,7 @@ jobs:
           python-version: "3.12"
 
       - name: Validate customer payload
-        run: python scripts/validate_payload.py
+        run: python scripts/validate-payload.py
 
       - name: Check existing customer
-        run: python scripts/check_customer.py
+        run: python scripts/check-customer.py
