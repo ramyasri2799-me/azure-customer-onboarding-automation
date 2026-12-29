@@ -29,7 +29,7 @@ def check_customer():
     for customer in existing_customers:
         if customer["customer_id"] == customer_id:
             print(f"Customer {customer_id} already exists.")
-            return False
+            raise SystemExit(1)
 
     print(f"Customer {customer_id} is new. Proceed with onboarding.")
     return True
