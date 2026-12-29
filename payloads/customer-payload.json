@@ -1,0 +1,9 @@
+{
+    "customer_id": "z001",
+    "customer_name": "Zudio",
+    "environment": "staging",
+    "region": "centralindia",
+    "resource_group": "rg-z001-staging-ind",
+    "storage_account": "z001storage",
+    "enable_monitoring": true
+}
