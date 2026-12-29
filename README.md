@@ -160,6 +160,9 @@ Main Purpose of registry file :
 4. If it doesn't exist, proceed with onboarding.
 5. After successful onboarding, automatically register the new customer.
 
+_________________________________________________________________________________________________________________________________________________________
+
+
 
 
 
