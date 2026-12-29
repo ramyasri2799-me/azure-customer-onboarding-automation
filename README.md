@@ -127,5 +127,19 @@ The automation now verifies customer configuration details and rejects invalid o
 
    .github/workflows/ – Reserved for GitHub Actions workflows.
 
+Customer validation step:
+In our customer onboarding automation, customer detection should identify whether a customer already exists before we proceed with onboarding.
+Read customer payload
+
+Validate payload
+
+Customer detection
+Check whether customer_id already exists
+Already exists
+Stop onboarding
+
+New customer
+Proceed to onboarding
+
 
 
