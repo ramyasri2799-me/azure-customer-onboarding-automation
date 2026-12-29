@@ -21,17 +21,17 @@ The solution uses a parameter-driven approach in which customer-specific details
 
 2. Project Directory Structure
 
-Created the following directories to organize the project:
+   Created the following directories to organize the project:
 
-payloads/ – Stores customer configuration payloads.
+   payloads/ – Stores customer configuration payloads.
 
-scripts/ – Contains Python automation scripts.
+   scripts/ – Contains Python automation scripts.
 
-tests/ – Reserved for test cases.
+   tests/ – Reserved for test cases.
 
-.github/workflows/ – Reserved for GitHub Actions workflows.
+   .github/workflows/ – Reserved for GitHub Actions workflows.
 
 3. Customer Payload Configuration
 
-Created a sample JSON payload named customer-staging.json to capture customer-specific onboarding information.
+   Created a sample JSON payload named customer-staging.json to capture customer-specific onboarding information.
 
