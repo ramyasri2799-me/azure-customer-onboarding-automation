@@ -126,11 +126,40 @@ ________________________________________________________________________________
 The automation now verifies customer configuration details and rejects invalid onboarding requests before they proceed to the infrastructure provisioning stage.
 
    .github/workflows/ – Reserved for GitHub Actions workflows.
+   
 
 Customer validation step:
 __________________________
 In our customer onboarding automation, customer detection should identify whether a customer already exists before we proceed with onboarding.
 Read customer payload
+
+Create the customer registry
+
+The registry will maintain a list of customers who have already been onboarded.
+
+azure-customer-onboarding-automation/
+│
+├── data/
+│   └── customer-registry.json
+│
+├── payloads/
+│   └── customer-staging.json
+│
+├── scripts/
+│   └── validate_payload.py
+│
+├── tests/
+│
+└── README.md
+
+Main Purpose of registry file :
+
+1. Read the customer ID from the payload.
+2. Check whether that ID already exists in the customer registry.
+3. If it exists, stop onboarding.
+4. If it doesn't exist, proceed with onboarding.
+5. After successful onboarding, automatically register the new customer.
+
 
 
 
