@@ -1,6 +1,6 @@
 # Azure-customer-onboarding-automation
 Phase 1
-___________________________________________________________
+___________________________________________________________ 
 Automated customer onboarding and Azure infrastructure provisioning using Python and GitHub Actions
 
 Project Overview
