@@ -1,0 +1,15 @@
+
+{
+    "customers": [
+        {
+            "customer_id": "CUST100",
+            "customer_name": "Retail_One",
+            "environment": "staging"
+        },
+        {
+            "customer_id": "CUST200",
+            "customer_name": "Retail_Two",
+            "environment": "production"
+        }
+    ]
+}
